@@ -23,12 +23,15 @@ public class Main {
         PrintWriter out =new PrintWriter(s.getOutputStream(), true);
 
         String version =in.readLine();
-        System.out.println("inserire stringa : ");
-        String str =scanner.nextLine();
-        out.println(str);
-        str =in.readLine();
-        System.out.println("stringa trasformata : " + str);
-
+        String exit= "exit";
+        String e = "";
+        do{
+            System.out.println("inserire stringa : ");
+            e =scanner.nextLine();
+            out.println(e);
+            e =in.readLine();
+            System.out.println("stringa trasformata : " + e);
+        }while(e.equals("EXIT"));
         scanner.close();
     }
 }
